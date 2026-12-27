@@ -4,7 +4,7 @@ version = "0.5.0"
 
 readme = "README.mbt.md"
 
-repository = "https://github.com/colmugx/fuwaroid"
+repository = "https://github.com/fuwaworks/fuwaroid"
 
 license = "Apache-2.0"
 
