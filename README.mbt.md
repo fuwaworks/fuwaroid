@@ -1,4 +1,15 @@
-# colmugx/fuwaroid
+<!-- Uncomment once fuwaroid.png is uploaded to fuwaworks/.github/profile/assets/ -->
+<!--
+<p align="center">
+  <img src="https://raw.githubusercontent.com/fuwaworks/.github/main/profile/assets/fuwaroid.png" width="320" alt="fuwaroid" />
+</p>
+-->
+
+# fuwaroid
+
+[![CI](https://github.com/fuwaworks/fuwaroid/actions/workflows/pr_check.yml/badge.svg)](https://github.com/fuwaworks/fuwaroid/actions/workflows/pr_check.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-8EE3E8?style=flat-square&labelColor=2D3553)](LICENSE)
+[![fuwaworks](https://img.shields.io/badge/org-fuwaworks-2D3553?style=flat-square)](https://github.com/fuwaworks)
 
 Lightweight actor-style concurrency primitives for
 [`moonbitlang/core/async`](https://mooncakes.io/docs/moonbitlang/core/async): private
@@ -6,6 +17,8 @@ state, a typed mailbox, and one serial loop. The host owns the lifecycle;
 the library owns the mailbox semantics — nothing else. The runtime
 underneath is single-threaded and cooperative: many Fuwaroids make
 **concurrent progress**, which is **not** multicore parallelism.
+
+Part of the [fuwaworks](https://github.com/fuwaworks) MoonBit infrastructure suite (published on mooncakes.io as `colmugx/fuwaroid`).
 
 
 ## Installation
@@ -15,7 +28,7 @@ add Fuwaroid to your MoonBit project. The async runtime is now part of
 `moonbitlang/core`, so no separate `moonbitlang/async` dependency is needed:
 
 ```sh
-moon add colmugx/fuwaroid@0.4.0
+moon add colmugx/fuwaroid@0.5.0
 ```
 
 Import the packages in the consuming package's `moon.pkg`:
